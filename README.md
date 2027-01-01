@@ -7,8 +7,10 @@
 **Golden House Curling** — an original top-down curling game in one static HTML file.
 Aim with the mouse, set curl with A/D, hold and release SPACE (or mouse) for power,
 then sweep (wiggle the mouse or hold S) while the stone slides. Four ends against a
-rival that draws, guards and takes out your stones; hammer, hog line and real
-closest-stone scoring included.
+rival that plans its shots by forward simulation — draws, guards and takeouts;
+hammer, hog line and real closest-stone scoring included. Per-end scoreboard,
+counting-stone highlights, tutorial overlay (H), touch controls, sweep/crowd
+sound, and textured ice with an animated crowd.
 
 ## Run it
 
